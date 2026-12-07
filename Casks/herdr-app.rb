@@ -12,6 +12,7 @@ cask "herdr-app" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :x86_64
   # The executable declares macOS 10.12, below Homebrew's minimum.
   depends_on :macos
