@@ -1,6 +1,6 @@
 cask "herdr-app" do
-  version "0.1.20"
-  sha256 "de7347a1ad8b65dbdf2892108ccf1867072619fbe74fd31d885d221a824cb5e2"
+  version "0.1.21"
+  sha256 "af28949b401ca3f322dd78addcea0c851881d812ab66a95fe921cc4d8b9cb915"
 
   url "https://github.com/CorrectRoadH/herdr-app/releases/download/v#{version}/herdr-app-macos-x86_64.tar.gz"
   name "Herdr"
