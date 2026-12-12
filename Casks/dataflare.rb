@@ -2,8 +2,8 @@ cask "dataflare" do
   arch arm: "aarch64", intel: "x64"
 
   version "3.2.6"
-  sha256 arm:   "81f304b414cccf2e8b3aff734ff1dfdfc754a335d47e619d2d18dc20a90aca16",
-         intel: "a09c1c0b6ddd91ff49516cd99646187cf9177388510f4e2dfab29bd79f3d67a8"
+  sha256 arm:   "6a7b1f58c992e9a2250502a7b0218959b658ccf02df59237cb5edf313f8c6bb8",
+         intel: "a64365e22e232214d97e177ba35aa15b3044e35bb2feca2471b23464d7b643ee"
 
   url "https://github.com/CorrectRoadH/dataflare/releases/download/v#{version}/Dataflare_#{version}_#{arch}.dmg"
   name "Dataflare"
