@@ -1,19 +1,19 @@
 class Concord < Formula
   desc "Local SDLC CLI for contracts, test evidence, and engineering memory"
   homepage "https://github.com/CorrectRoadH/Concord"
-  version "0.17.15"
+  version "0.18.1"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
-    url "https://github.com/CorrectRoadH/Concord/releases/download/v0.17.15/concord-0.17.15-darwin-arm64.tar.gz"
-    sha256 "58995bd80bd5db0fc86c9f07daa52af2474488e9314040bbabc870e57b7119f7"
+    url "https://github.com/CorrectRoadH/Concord/releases/download/v0.18.1/concord-0.18.1-darwin-arm64.tar.gz"
+    sha256 "4644378b3a6651fa811e8dab5811c07b0b547724fe3306342e896bbe1f547cbf"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/CorrectRoadH/Concord/releases/download/v0.17.15/concord-0.17.15-linux-x64.tar.gz"
-    sha256 "432972c89f8068cd3880e8436e34973e9c9d257f8ed136714d728f9dab1c2627"
+    url "https://github.com/CorrectRoadH/Concord/releases/download/v0.18.1/concord-0.18.1-linux-x64.tar.gz"
+    sha256 "847a37066b8862ef8c8f7b0a43d9f318baf299d9a0177a1d7a71eb9203270ab0"
   end
 
   depends_on "git"
