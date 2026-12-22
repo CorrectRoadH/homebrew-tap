@@ -2,10 +2,10 @@
 let
   concord = stdenv.mkDerivation {
     pname = "concord";
-    version = "0.18.1";
+    version = "0.18.2";
     src = fetchurl {
-      url = "https://github.com/CorrectRoadH/Concord/releases/download/v0.18.1/concord-0.18.1-linux-x64.tar.gz";
-      sha256 = "847a37066b8862ef8c8f7b0a43d9f318baf299d9a0177a1d7a71eb9203270ab0";
+      url = "https://github.com/CorrectRoadH/Concord/releases/download/v0.18.2/concord-0.18.2-linux-x64.tar.gz";
+      sha256 = "262a69089d26aacddeaacbc74e0a3ed7e3a3d3c90335193aac2607f26c295d88";
     };
     sourceRoot = ".";
     nativeBuildInputs = [ autoPatchelfHook makeWrapper python3 ];
@@ -27,7 +27,7 @@ let
       assert metadata['format'] == 'concord.native-artifact/v2' and metadata['target'] == 'linux-x64-glibc'
       assert metadata['upstreamManifestSha256'] == hashlib.sha256((root / 'manifest.json').read_bytes()).hexdigest()
       assert metadata['binarySha256'] == hashlib.sha256((root / 'lib/libhawdb_ffi.so').read_bytes()).hexdigest()
-      assert json.loads(Path('app/package.json').read_text())['version'] == '0.18.1'
+      assert json.loads(Path('app/package.json').read_text())['version'] == '0.18.2'
       PY
       mkdir -p "$out/libexec/concord" "$out/bin"
       cp -a bin runtime app licenses "$out/libexec/concord/"
